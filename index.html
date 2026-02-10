@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Formations électorales – NDH Cameroun</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* --- BASE --- */
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+      color: #1f2933;
+      overflow-x: hidden;
+    }
+
+    /* --- ANIMATIONS KEYFRAMES --- */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* --- CLASSES D'ANIMATION --- */
+    .animate-fade-in {
+      animation: fadeIn 1s ease-out forwards;
+    }
+
+    .animate-up {
+      opacity: 0;
+      animation: fadeInUp 0.8s ease-out forwards;
+    }
+
+    /* Délais pour l'apparition séquentielle */
+    .delay-1 { animation-delay: 0.2s; }
+    .delay-2 { animation-delay: 0.4s; }
+    .delay-3 { animation-delay: 0.6s; }
+    .delay-4 { animation-delay: 0.8s; }
+
+    /* --- LAYOUT --- */
+    header {
+      background: #ffffff;
+      padding: 20px 0;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+      animation: fadeIn 1s ease-in;
+    }
+
+    .header-content {
+      max-width: 900px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 0 20px;
+    }
+
+    .logo {
+      height: 60px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #0f3c5f;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 1.05rem;
+      margin-bottom: 40px;
+      color: #4b5563;
+    }
+
+    /* --- CARDS --- */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+      border-color: #0f3c5f;
+    }
+
+    .card h2 {
+      color: #0f3c5f;
+      margin-top: 0;
+      font-size: 1.4rem;
+    }
+
+    .date {
+      font-weight: bold;
+      margin: 10px 0;
+      color: #f97316;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* --- BUTTONS --- */
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 20px;
+      background: #0f3c5f;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      filter: brightness(1.2);
+      transform: scale(1.02);
+      box-shadow: 0 4px 12px rgba(15, 60, 95, 0.3);
+    }
+
+    .btn.orange {
+      background: #f97316;
+    }
+
+    .btn.orange:hover {
+      box-shadow: 0 4px 12px rgba(249, 115, 22, 0.3);
+    }
+
+    footer {
+      text-align: center;
+      margin: 60px 0 30px;
+      font-size: 0.9rem;
+      color: #9ca3af;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-content">
+      <img src="https://www.ndhcameroun.org/wp-content/uploads/2025/05/cropped-Logo-ndh-ronds-bbbbbbbbbbbbbb.webp" alt="Logo NDH Cameroun" class="logo">
+    </div>
+  </header>
+
+  <div class="container">
+    <h1 class="animate-up delay-1">La démocratie a besoin de votre engagement</h1>
+    
+    <p class="subtitle animate-up delay-2">
+      Nouveaux Droits de l’Homme (NDH) propose des formations électorales
+      ouvertes à tous. <br><strong>Choisissez la session qui vous convient.</strong>
+    </p>
+
+    <div class="cards">
+
+      <div class="card animate-up delay-3">
+        <div>
+          <h2>Atelier Animateurs Électoraux</h2>
+          <p class="date">📅 25 février 2026</p>
+          <p>
+            Devenez un leader de terrain ! Cette session est axée sur la <strong>mobilisation citoyenne</strong> et l’animation de proximité pour booster la participation.
+          </p>
+        </div>
+        <a href="https://forms.gle/n2DF4jWkyWwStUK4A" class="btn orange">Choisir cette formation</a>
+      </div>
+
+      <div class="card animate-up delay-4">
+        <div>
+          <h2>Manuel des Représentants</h2>
+          <p class="date">📅 27 février 2026</p>
+          <p>
+            Maîtrisez les aspects techniques. Apprenez le <strong>rôle crucial du représentant</strong> et les procédures légales au sein des bureaux de vote.
+          </p>
+        </div>
+        <a href="https://forms.gle/WvfX8v4khsbEwKbZA" class="btn">Choisir cette formation</a>
+      </div>
+
+    </div>
+
+    <footer class="animate-fade-in delay-4">
+      © 2026 – Nouveaux Droits de l’Homme (NDH) Cameroun <br>
+      <em>Inscriptions ouvertes jusqu'au 21 février.</em>
+    </footer>
+  </div>
+
+</body>
+</html>
